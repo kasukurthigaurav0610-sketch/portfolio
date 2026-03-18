@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gaurav Sri Harsha | Projects</title>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML & CSS Projects — Gaurav Sri Harsha</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+    :root {
+        --bg-deep: #06211c;
+        --bg-card: #0b2e27;
+        --accent-mint: #2dd4bf;
+        --text-light: #f0fdfa;
+        --text-dim: #94a3b8;
+    }
+
+    * { box-sizing: border-box; margin:0; padding:0; font-family: 'Outfit', sans-serif; }
+    body { background: var(--bg-deep); color: var(--text-light); }
+
+    /* Navbar */
+    .navbar { padding: 18px 8%; display:flex; justify-content:space-between; align-items:center; background: rgba(6,33,28,0.9); border-bottom:1px solid rgba(45,212,191,0.06); position:sticky; top:0; z-index:1000 }
+    .navbar h2 { color:var(--accent-mint); font-weight:800 }
+    .navbar a { color:var(--text-light); text-decoration:none }
+
+    header { text-align:center; padding:56px 8%; border-bottom:1px solid rgba(255,255,255,0.03) }
+    header h1 { font-size:2rem; color:var(--accent-mint); margin-bottom:8px }
+    header p { color:var(--text-dim); max-width:720px; margin: 0 auto }
+
+    section { padding:56px 8% }
+    .title-area { text-align:center; margin-bottom:36px }
+    .title-area h2 { font-size:1.6rem }
+    .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(240px,1fr)); gap:20px }
+
+    .card { background:var(--bg-card); padding:24px; border-radius:14px; border:1px solid rgba(255,255,255,0.04); transition: transform .25s ease, box-shadow .25s ease }
+    .card:hover { transform: translateY(-8px); box-shadow: 0 12px 30px rgba(45,212,191,0.06); border-color:var(--accent-mint) }
+    .card a { color:var(--accent-mint); font-weight:700; text-decoration:none }
+    .card p { color:var(--text-dim); margin-top:8px; font-size:0.95rem }
+    .meta { font-size:0.8rem; color:var(--text-dim); margin-top:10px }
+
+    footer { text-align:center; padding:36px 8%; color:var(--text-dim) }
+    @media (max-width:600px){ header{padding:32px 6%} section{padding:32px 6%} }
+    </style>
+</head>
+<body>
+
+    <div class="navbar">
+        <h2>Projects Hub</h2>
+        <div><a href="index.html">← Back to Portfolio</a></div>
+    </div>
+
+    <header>
+        <h1>All HTML & CSS Projects</h1>
+        <p>Combined index of the site's HTML and CSS pages — all in one place.</p>
+    </header>
+
+    <section>
+        <div class="title-area">
+            <h2>HTML Pages</h2>
+            <p>Open any project in a new tab.</p>
+        </div>
+
+        <div class="grid">
+            <!-- Top-level root files -->
+            <div class="card"><a href="../samp.html" target="_blank">samp.html</a><p>Sample page</p></div>
+            <div class="card"><a href="../pro3.html" target="_blank">pro3.html</a><p>Project pro3</p></div>
+            <div class="card"><a href="../pro.html" target="_blank">pro.html</a><p>Project pro</p></div>
+            <div class="card"><a href="../screen.html" target="_blank">screen.html</a><p>Screen demo</p></div>
+            <div class="card"><a href="../animations.html" target="_blank">animations.html</a><p>Animations examples</p></div>
+
+            <!-- useful single-file tools -->
+            <div class="card"><a href="../mediaquery.html" target="_blank">mediaquery.html</a><p>Media query demo</p></div>
+
+            <!-- folders -->
+            <div class="card"><a href="../lists/index.html" target="_blank">lists/index.html</a><p>Lists demos</p></div>
+            <div class="card"><a href="../chatPage/index.html" target="_blank">chatPage</a><p>Chat page</p></div>
+            <div class="card"><a href="../card1/index.html" target="_blank">card1</a><p>Card component</p></div>
+            <div class="card"><a href="../form-creation/index.html" target="_blank">form-creation</a><p>Form examples</p></div>
+            <div class="card"><a href="../food-order-page/index.html" target="_blank">food-order-page</a><p>Food order UI</p></div>
+            <div class="card"><a href="../menu-items/index.html" target="_blank">menu-items</a><p>Menu items demo</p></div>
+            <div class="card"><a href="../table_demo/index.html" target="_blank">table_demo</a><p>Table demos</p></div>
+            <div class="card"><a href="../table-list-project/index.html" target="_blank">table-list-project</a><p>Table list project</p></div>
+        </div>
+    </section>
+
+    <!-- Removed extra sections per request; only 'HTML Pages' section remains -->
+
+    <footer>
+        <p>© 2026 Gaurav Sri Harsha</p>
+    </footer>
+
+</body>
+</html>
